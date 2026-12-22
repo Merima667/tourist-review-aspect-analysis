@@ -228,3 +228,6 @@ data/annotation/
 
 # Error analysis files with review text
 data/error_analysis/
+
+# Trained models (too large)
+models/
