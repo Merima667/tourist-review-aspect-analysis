@@ -17,3 +17,16 @@ tr_test,restaurant,food,wrong_sentiment,2
 tr_test,restaurant,location,missed_aspect,42
 tr_test,restaurant,price,missed_aspect,109
 tr_test,restaurant,staff,missed_aspect,229
+bs_test,hotel,food,missed_aspect,23
+bs_test,hotel,location,missed_aspect,23
+bs_test,hotel,price,missed_aspect,9
+bs_test,hotel,staff,false_aspect,2
+bs_test,hotel,staff,missed_aspect,67
+bs_test,restaurant,food,false_aspect,2
+bs_test,restaurant,food,missed_aspect,72
+bs_test,restaurant,food,wrong_sentiment,1
+bs_test,restaurant,location,missed_aspect,5
+bs_test,restaurant,price,missed_aspect,9
+bs_test,restaurant,staff,false_aspect,2
+bs_test,restaurant,staff,missed_aspect,58
+bs_test,restaurant,staff,wrong_sentiment,2
