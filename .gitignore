@@ -225,3 +225,6 @@ data/processed/
 #Annotations
 
 data/annotation/
+
+# Error analysis files with review text
+data/error_analysis/

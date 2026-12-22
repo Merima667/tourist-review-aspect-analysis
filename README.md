@@ -40,6 +40,7 @@ Run all commands from the project root, in this order:
     python src/analyze_data.py       # tables and charts -> results/data_analysis/
     python src/baseline.py         # TF-IDF baseline -> results/baseline/
     python src/kappa.py            # inter-annotator agreement -> results/kappa/ (needs data/annotation/)
+    python src/error_analysis.py   # baseline errors for manual analysis -> results/error_analysis/, data/error_analysis/
 
 The random seed is fixed (`SEED = 42` in `src/preprocess.py`), so the split is always the same.
 
